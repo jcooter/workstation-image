@@ -146,14 +146,14 @@ EXCLUDED_PACKAGES=(
 )
 
 # Version-specific package exclusions
-case "$FEDORA_MAJOR_VERSION" in
-    42)
+#case "$FEDORA_MAJOR_VERSION" in
+#    42)
         EXCLUDED_PACKAGES+=(gnome-software cosign)
-        ;;
-    43)
-        EXCLUDED_PACKAGES+=(gnome-software cosign)
-        ;;
-esac
+#        ;;
+#    43)
+#        EXCLUDED_PACKAGES+=(gnome-software cosign)
+#        ;;
+#esac
 
 # Remove excluded packages if they are installed
 if [[ "${#EXCLUDED_PACKAGES[@]}" -gt 0 ]]; then
