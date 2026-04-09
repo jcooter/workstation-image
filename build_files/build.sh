@@ -29,7 +29,7 @@ dnf5 -y install openvpn NetworkManager-openvpn
 # Support for Dell fingerprint readers
 dnf5 -y copr enable grahamwhiteuk/libfprint-tod
 dnf5 -y swap libfprint libfprint-tod
-dnf5 -y install libfprint-2-tod1-broadcom libfprint-tod-selinux
+dnf5 -y install libfprint-2-tod1-broadcom-cv3plus libfprint-tod-selinux
 dnf5 -y copr disable grahamwhiteuk/libfprint-tod
 
 # bluefin packages
