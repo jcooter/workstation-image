@@ -10,12 +10,10 @@ dnf5 -y install openbao openbao-vault-compat
 
 dnf5 -y install gpsd gpsd-clients gpsd-qt
 
-dnf5 -y install libfido2 fido2-tools pcsc-tools
+dnf5 -y install libfido2 fido2-tools pcsc-tools pcsc-lite-libs
 
 dnf5 -y install pipx
-pipx install git+https://github.com/Cryptnox/cryptnox-fido2-bridge.git
 
-pipx install sslyze
 
 # Support for Dell fingerprint readers
 dnf5 -y copr enable grahamwhiteuk/libfprint-tod
