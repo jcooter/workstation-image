@@ -10,7 +10,7 @@ dnf5 -y install openbao openbao-vault-compat
 
 dnf5 -y install gpsd gpsd-clients gpsd-qt
 
-dnf5 -y install libfido2 fido2-tools pcsc-tools pcsc-lite-libs
+dnf5 -y install libfido2 fido2-tools pcsc-tools pcsc-lite-libs pcsc-lite-devel
 
 dnf5 -y install pipx
 
