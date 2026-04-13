@@ -14,6 +14,8 @@ dnf5 -y install libfido2 fido2-tools pcsc-tools pcsc-lite-libs pcsc-lite-devel
 
 dnf5 -y install pipx
 
+dns5 -y install https://web9001.nomachine.com/download/9.4/Linux/nomachine_9.4.14_1_x86_64.rpm
+
 
 # Support for Dell fingerprint readers
 dnf5 -y copr enable grahamwhiteuk/libfprint-tod
