@@ -24,3 +24,6 @@ dnf5 -y copr disable grahamwhiteuk/libfprint-tod
 #### Example for enabling a System Unit File
 
 systemctl enable podman.socket
+systemctl enable pcscd.service
+systemctl enable fprintd
+
