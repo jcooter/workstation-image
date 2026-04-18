@@ -16,7 +16,7 @@ dnf5 -y install pipx
 
 dnf5 -y install https://web9001.nomachine.com/download/9.4/Linux/nomachine_9.4.14_1_x86_64.rpm
 
-dnf5 -y install libcec libcec-python3 libcec-devel platform
+dnf5 -y install libcec python3-libcec libcec-devel platform
 
 
 # Support for Dell fingerprint readers
