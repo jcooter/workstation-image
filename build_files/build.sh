@@ -18,6 +18,8 @@ dnf5 -y install https://web9001.nomachine.com/download/9.4/Linux/nomachine_9.4.1
 
 dnf5 -y install libcec python3-libcec libcec-devel platform
 
+dnf5 -y install nmap nmap-ncat
+
 
 # Support for Dell fingerprint readers
 dnf5 -y copr enable grahamwhiteuk/libfprint-tod
