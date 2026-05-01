@@ -12,7 +12,7 @@ dnf5 -y install gpsd gpsd-clients gpsd-qt
 
 dnf5 -y install libfido2 fido2-tools pcsc-tools pcsc-lite-libs pcsc-lite-devel
 
-dnf5 -y install pipx
+dnf5 -y install pipx nodejs
 
 dnf5 -y install https://web9001.nomachine.com/download/9.4/Linux/nomachine_9.4.14_1_x86_64.rpm
 
