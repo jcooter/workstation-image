@@ -20,6 +20,8 @@ dnf5 -y install libcec python3-libcec libcec-devel platform
 
 dnf5 -y install nmap nmap-ncat
 
+dnf5 -y install tio
+
 
 # Support for Dell fingerprint readers
 dnf5 -y copr enable grahamwhiteuk/libfprint-tod
