@@ -14,7 +14,7 @@ dnf5 -y install libfido2 fido2-tools pcsc-tools pcsc-lite-libs pcsc-lite-devel
 
 dnf5 -y install pipx nodejs
 
-dnf5 -y install https://web9001.nomachine.com/download/9.4/Linux/nomachine_9.4.14_1_x86_64.rpm
+dnf5 -y install https://web9001.nomachine.com/download/9.6/Linux/nomachine_9.6.3_1_x86_64.rpm
 
 dnf5 -y install libcec python3-libcec libcec-devel platform
 
