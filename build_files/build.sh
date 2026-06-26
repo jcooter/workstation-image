@@ -22,6 +22,9 @@ dnf5 -y install nmap nmap-ncat
 
 dnf5 -y install tio
 
+dnf5 config-manager addrepo --from-repofile=https://rpm.releases.hashicorp.com/fedora/hashicorp.repo
+dnf5 -y install terraform
+
 
 # Support for Dell fingerprint readers
 dnf5 -y copr enable grahamwhiteuk/libfprint-tod
