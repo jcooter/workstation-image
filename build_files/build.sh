@@ -22,6 +22,8 @@ dnf5 -y install nmap nmap-ncat
 
 dnf5 -y install tio
 
+dnf5 -y install dotnet-sdk-8.0
+
 dnf5 config-manager addrepo --from-repofile=https://rpm.releases.hashicorp.com/fedora/hashicorp.repo
 dnf5 -y install terraform
 
